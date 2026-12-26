@@ -1,22 +1,22 @@
-# Free German Learning Resources 🌍
+# Free German Learning Resources
 
 Free German learning resources for learners worldwide.
 
-## 🌍 Explore by Language
+## Explore by Language
 
-- 🇬🇧 [English](#for-english-speakers)
-- 🇪🇸 [Español](#for-spanish-speakers)
-- 🇸🇦 [العربية](#for-arabic-speakers)
-- 🇻🇳 [Tiếng Việt](#for-vietnamese-speakers)
-- 🇨🇳 [中文](#for-chinese-speakers)
+- [English](#for-english-speakers)
+- [Español](#for-spanish-speakers)
+- [العربية](#for-arabic-speakers)
+- [Tiếng Việt](#for-vietnamese-speakers)
+- [中文](#for-chinese-speakers)
 
 ---
 
 ## For English Speakers
 
-Free courses, grammar, vocabulary, listening and practice.
+Free resources to learn German, including courses, grammar, vocabulary, listening and practice.
 
-### 📚 Learning Resources
+### Websites
 
 - [DW Learn German](https://learngerman.dw.com/) – Courses and exercises.
 - [VHS Lernportal](https://www.vhs-lernportal.de/) – German courses.
@@ -38,7 +38,7 @@ Free courses, grammar, vocabulary, listening and practice.
 
 Recursos gratuitos para aprender alemán en español.
 
-### 📺 Canales de YouTube
+### YouTube Channels
 
 - [Ra Di Alemán](https://www.youtube.com/@RaDialem%C3%A1n) – Clases y gramática alemana.
 
@@ -48,7 +48,7 @@ Recursos gratuitos para aprender alemán en español.
 
 مصادر مجانية لتعلم اللغة الألمانية باللغة العربية.
 
-### 📺 قنوات يوتيوب
+### YouTube Channels
 
 - [Mohammad Shehata](https://www.youtube.com/@MohammadShehata-Official) – دروس وقواعد اللغة الألمانية.
 
@@ -58,7 +58,7 @@ Recursos gratuitos para aprender alemán en español.
 
 Tài liệu và nguồn học tiếng Đức miễn phí bằng tiếng Việt.
 
-### 📺 Kênh YouTube
+### YouTube Channels
 
 - [Tam Nguyen PRIMA](https://www.youtube.com/@TamNguyenPRIMA) – Học tiếng Đức qua các bài giảng và video.
 
@@ -68,19 +68,21 @@ Tài liệu và nguồn học tiếng Đức miễn phí bằng tiếng Việt.
 
 提供免费的德语学习资源，帮助中文学习者学习德语。
 
-### 📚 学习网站
+### Websites
 
 - [Leon Deutsch](https://leondeutsch.cn/) – 面向中文学习者的德语学习资源。
 
-### 📺 YouTube 频道
+### YouTube Channels
 
 - [RRRanTV](https://www.youtube.com/@RRRanTV) – 德语学习视频和教学内容。
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome!
+
+You can contribute by suggesting:
 
 - Free learning websites
 - YouTube channels
@@ -89,4 +91,4 @@ Contributions are welcome!
 - Listening and speaking resources
 - Resources in other languages
 
-**Let's make German learning accessible to everyone!** 🌍
+**Let's make German learning accessible to everyone!**
