@@ -13,6 +13,8 @@ Free German learning resources for learners worldwide.
 - [Türkçe](#almanca-öğrenenler-için)
 - [العربية](#للناطقين-باللغة-العربية)
 - [فارسی](#برای-فارسی‌زبانان)
+- [اردو](#جرمن-سیکھنے-والوں-کے-لیے)
+- [हिन्दी](#हिंदी-भाषियों-के-लिए)
 
 ---
 
@@ -90,6 +92,22 @@ Türkçe konuşanlar için ücretsiz Almanca öğrenme kaynakları.
 منابع رایگان برای یادگیری زبان آلمانی به زبان فارسی.
 
 - [کانال یوتیوب](https://www.youtube.com/channel/UCuIOx62l3VXPK8GBW6vB9JQ) – آموزش زبان آلمانی به زبان فارسی.
+
+---
+
+## جرمن سیکھنے والوں کے لیے
+
+جرمن زبان سیکھنے کے لیے اردو میں مفت تعلیمی وسائل۔
+
+- [یوٹیوب چینل](https://www.youtube.com/channel/UCohB78pIc2uenOYwn5r1jWQ) – جرمن زبان سیکھنے کے لیے اسباق اور ویڈیوز۔
+
+---
+
+## हिंदी भाषियों के लिए
+
+हिंदी में जर्मन भाषा सीखने के लिए मुफ्त शैक्षिक संसाधन।
+
+- [YouTube चैनल](https://www.youtube.com/channel/UCohB78pIc2uenOYwn5r1jWQ) – जर्मन भाषा सीखने के लिए पाठ और वीडियो।
 
 ---
 
