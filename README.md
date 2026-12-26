@@ -1,17 +1,16 @@
-
 # Free German Learning Resources 🌍
 
 Free German learning resources for learners worldwide.
 
 ## 🌍 Explore by Language
 
-- 🇬🇧 [English](#-for-english-speakers)
-- 🇸🇦 [العربية](#-for-arabic-speakers)
-- 🇪🇸 [Español](#-for-spanish-speakers)
+- [English](#for-english-speakers)
+- [Español](#for-spanish-speakers)
+- [العربية](#for-arabic-speakers)
 
 ---
 
-## 🇬🇧 For English Speakers
+## For English Speakers
 
 Free courses, grammar, vocabulary, listening and practice.
 
@@ -33,23 +32,23 @@ Free courses, grammar, vocabulary, listening and practice.
 
 ---
 
-## 🇸🇦 For Arabic Speakers
-
-مصادر مجانية لتعلم اللغة الألمانية باللغة العربية.
-
-### 📺 قنوات يوتيوب
-
-- [Mohammad Shehata](https://www.youtube.com/@MohammadShehata-Official) – دروس وقواعد اللغة الألمانية.
-
----
-
-## 🇪🇸 For Spanish Speakers
+## For Spanish Speakers
 
 Recursos gratuitos para aprender alemán en español.
 
 ### 📺 Canales de YouTube
 
 - [Ra Di Alemán](https://www.youtube.com/@RaDialem%C3%A1n) – Clases y gramática alemana.
+
+---
+
+## For Arabic Speakers
+
+مصادر مجانية لتعلم اللغة الألمانية باللغة العربية.
+
+### 📺 قنوات يوتيوب
+
+- [Mohammad Shehata](https://www.youtube.com/@MohammadShehata-Official) – دروس وقواعد اللغة الألمانية.
 
 ---
 
