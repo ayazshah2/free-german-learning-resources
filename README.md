@@ -1,6 +1,7 @@
+
 # Free German Learning Resources
 
-A curated collection of free German learning resources for learners worldwide. Discover courses, grammar guides, vocabulary tools, listening practice and YouTube channels for different learning levels.
+A curated collection of free German learning resources for learners worldwide. Explore free courses, grammar explanations, vocabulary tools, listening practice, reading materials and YouTube channels for different learning levels.
 
 ## Table of Contents
 
@@ -12,72 +13,84 @@ A curated collection of free German learning resources for learners worldwide. D
 
 ## For English Speakers
 
-German learning resources for English-speaking learners, including free courses, grammar, vocabulary, listening, speaking and exercises.
+Free German learning resources for English-speaking learners, covering courses, grammar, vocabulary, listening, speaking and reading.
 
-### Free German Courses
+1. **DW Learn German** – Free German courses, interactive lessons and learning exercises.
 
-| Resource | Description | Link |
-|---|---|---|
-| DW Learn German | Free German courses and interactive lessons. | [Visit](https://learngerman.dw.com/) |
-| VHS Lernportal | Free structured German courses. | [Visit](https://www.vhs-lernportal.de/) |
-| Goethe-Institut | German exercises and learning materials. | [Visit](https://www.goethe.de/en/spr/ueb.html) |
+   [Visit Website](https://learngerman.dw.com/)
 
-### German Grammar
+2. **VHS Lernportal** – Structured German courses and exercises for different learning levels.
 
-| Resource | Description | Link |
-|---|---|---|
-| Lingolia | Grammar explanations and exercises. | [Visit](https://deutsch.lingolia.com/en/) |
+   [Visit Website](https://www.vhs-lernportal.de/)
 
-### German Vocabulary and Dictionaries
+3. **Goethe-Institut** – Free German grammar, vocabulary and interactive learning exercises.
 
-| Resource | Description | Link |
-|---|---|---|
-| Daily German Tutor | German-English vocabulary and translations. | [Visit](https://dailygermantutor.com/) |
-| PONS | German-English dictionary. | [Visit](https://en.pons.com/translate/german-english) |
-| dict.cc | German-English vocabulary and translations. | [Visit](https://www.dict.cc/) |
-| Anki | Vocabulary flashcards and spaced repetition. | [Visit](https://apps.ankiweb.net/) |
+   [Visit Website](https://www.goethe.de/en/spr/ueb.html)
 
-### Listening and Speaking
+4. **Lingolia** – German grammar explanations, examples and practice exercises.
 
-| Resource | Description | Link |
-|---|---|---|
-| Easy German | Real-life German conversations. | [Visit](https://www.easygerman.org/) |
-| Slow German | German podcasts for learners. | [Visit](https://slowgerman.com/) |
-| Forvo | Native German pronunciation. | [Visit](https://forvo.com/languages/de/) |
+   [Visit Website](https://deutsch.lingolia.com/en/)
 
-### Reading Practice
+5. **Daily German Tutor** – German-English vocabulary, word meanings, translations and interactive exercises.
 
-| Resource | Description | Link |
-|---|---|---|
-| Nachrichtenleicht | News in easy German. | [Visit](https://www.nachrichtenleicht.de/) |
-| Deutsche Welle | German news and reading materials. | [Visit](https://www.dw.com/) |
+   [Visit Website](https://dailygermantutor.com/)
+
+6. **PONS** – German-English dictionary for translations and vocabulary learning.
+
+   [Visit Website](https://en.pons.com/translate/german-english)
+
+7. **dict.cc** – German-English dictionary with translations and vocabulary references.
+
+   [Visit Website](https://www.dict.cc/)
+
+8. **Anki** – Vocabulary flashcards and spaced repetition to help remember German words.
+
+   [Visit Website](https://apps.ankiweb.net/)
+
+9. **Easy German** – Learn everyday German through real-life conversations and videos.
+
+   [Visit Website](https://www.easygerman.org/)
+
+10. **Slow German** – German podcasts designed to improve listening comprehension.
+
+    [Visit Website](https://slowgerman.com/)
+
+11. **Forvo** – Listen to the pronunciation of German words by native speakers.
+
+    [Visit Website](https://forvo.com/languages/de/)
+
+12. **Nachrichtenleicht** – Read current news in simplified German.
+
+    [Visit Website](https://www.nachrichtenleicht.de/)
+
+13. **Deutsche Welle** – German news, articles and reading materials for language learners.
+
+    [Visit Website](https://www.dw.com/)
 
 ---
 
 ## For Arabic Speakers
 
-German learning resources for Arabic-speaking learners.
+Free German learning resources for Arabic-speaking learners.
 
-### German Learning YouTube Channels
+1. **Mohammad Shehata** – German language lessons, grammar explanations and learning guidance in Arabic.
 
-| Resource | Description | Link |
-|---|---|---|
-| Mohammad Shehata | German language lessons and learning explanations for Arabic speakers. | [Visit YouTube Channel](https://www.youtube.com/@MohammadShehata-Official) |
+   [Visit YouTube Channel](https://www.youtube.com/@MohammadShehata-Official)
 
 ---
 
 ## For Spanish Speakers
 
-German learning resources for Spanish-speaking learners.
+Free German learning resources for Spanish-speaking learners.
 
-### German Learning YouTube Channels
+1. **Ra Di Alemán** – Learn German through Spanish-language video lessons, explanations and learning materials.
 
-| Resource | Description | Link |
-|---|---|---|
-| Ra Di Alemán | Learn German through Spanish-language video lessons and explanations. | [Visit YouTube Channel](https://www.youtube.com/@RaDialem%C3%A1n) |
+   [Visit YouTube Channel](https://www.youtube.com/@RaDialem%C3%A1n)
 
 ---
 
 ## Contributing
 
 Contributions are welcome! Help us discover and share useful free German learning resources for learners worldwide.
+
+If you know a useful website, YouTube channel, course or learning tool, feel free to suggest it for inclusion in this collection.
