@@ -9,6 +9,8 @@ Free German learning resources for learners worldwide.
 - [العربية](#للناطقين-باللغة-العربية)
 - [Tiếng Việt](#dành-cho-người-học-tiếng-đức)
 - [中文](#中文学习者)
+- [Türkçe](#almanca-öğrenenler-için)
+- [فارسی](#برای-فارسی‌زبانان)
 
 ---
 
@@ -62,6 +64,22 @@ Tài liệu và nguồn học tiếng Đức miễn phí bằng tiếng Việt.
 
 - [Leon Deutsch](https://leondeutsch.cn/) – 面向中文学习者的德语学习资源。
 - [RRRanTV](https://www.youtube.com/@RRRanTV) – 德语学习视频和教学内容。
+
+---
+
+## Almanca Öğrenenler İçin
+
+Türkçe konuşanlar için ücretsiz Almanca öğrenme kaynakları.
+
+- [YouTube Kanalı](https://www.youtube.com/channel/UCqfbVU8aEdM6Nkn9GxrcZDg) – Almanca öğrenme dersleri ve videoları.
+
+---
+
+## برای فارسی‌زبانان
+
+منابع رایگان برای یادگیری زبان آلمانی به زبان فارسی.
+
+- [کانال یوتیوب](https://www.youtube.com/channel/UCuIOx62l3VXPK8GBW6vB9JQ) – آموزش زبان آلمانی به زبان فارسی.
 
 ---
 
