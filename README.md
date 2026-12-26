@@ -4,9 +4,11 @@ Free German learning resources for learners worldwide.
 
 ## 🌍 Explore by Language
 
-- [English](#for-english-speakers)
-- [Español](#for-spanish-speakers)
-- [العربية](#for-arabic-speakers)
+- 🇬🇧 [English](#for-english-speakers)
+- 🇪🇸 [Español](#for-spanish-speakers)
+- 🇸🇦 [العربية](#for-arabic-speakers)
+- 🇻🇳 [Tiếng Việt](#for-vietnamese-speakers)
+- 🇨🇳 [中文](#for-chinese-speakers)
 
 ---
 
@@ -49,6 +51,30 @@ Recursos gratuitos para aprender alemán en español.
 ### 📺 قنوات يوتيوب
 
 - [Mohammad Shehata](https://www.youtube.com/@MohammadShehata-Official) – دروس وقواعد اللغة الألمانية.
+
+---
+
+## For Vietnamese Speakers
+
+Tài liệu và nguồn học tiếng Đức miễn phí bằng tiếng Việt.
+
+### 📺 Kênh YouTube
+
+- [Tam Nguyen PRIMA](https://www.youtube.com/@TamNguyenPRIMA) – Học tiếng Đức qua các bài giảng và video.
+
+---
+
+## For Chinese Speakers
+
+提供免费的德语学习资源，帮助中文学习者学习德语。
+
+### 📚 学习网站
+
+- [Leon Deutsch](https://leondeutsch.cn/) – 面向中文学习者的德语学习资源。
+
+### 📺 YouTube 频道
+
+- [RRRanTV](https://www.youtube.com/@RRRanTV) – 德语学习视频和教学内容。
 
 ---
 
