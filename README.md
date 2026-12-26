@@ -1,97 +1,82 @@
 
 # Free German Learning Resources 🌍
 
-A curated collection of free German learning resources for learners worldwide. Discover free courses, grammar guides, vocabulary tools, listening practice, exercises and YouTube channels in different languages.
+Free German learning resources for learners worldwide.
 
 ## 🌍 Explore by Language
 
-- 🇬🇧 [English](#for-english-speakers)
-- 🇸🇦 [العربية](#for-arabic-speakers)
-- 🇪🇸 [Español](#for-spanish-speakers)
+- 🇬🇧 [English](#-for-english-speakers)
+- 🇸🇦 [العربية](#-for-arabic-speakers)
+- 🇪🇸 [Español](#-for-spanish-speakers)
 
 ---
 
 ## 🇬🇧 For English Speakers
 
-Learn German for free with carefully selected resources for English-speaking learners. Explore online courses, grammar explanations, vocabulary, pronunciation, listening practice and exercises for different learning levels.
+Free courses, grammar, vocabulary, listening and practice.
 
-### Free German Learning Resources
+### 📚 Learning Resources
 
-1. **DW Learn German** – Free German courses, interactive lessons and learning exercises.
-
+1. **DW Learn German** – Courses and exercises.  
    [Visit Website](https://learngerman.dw.com/)
 
-2. **VHS Lernportal** – Structured German courses and exercises for different learning levels.
-
+2. **VHS Lernportal** – Structured German courses.  
    [Visit Website](https://www.vhs-lernportal.de/)
 
-3. **Goethe-Institut** – Free German grammar, vocabulary and interactive learning exercises.
-
+3. **Goethe-Institut** – Grammar and practice.  
    [Visit Website](https://www.goethe.de/en/spr/ueb.html)
 
-4. **Lingolia** – German grammar explanations, examples and practice exercises.
-
+4. **Lingolia** – Grammar and exercises.  
    [Visit Website](https://deutsch.lingolia.com/en/)
 
-5. **Daily German Tutor** – German-English vocabulary, word meanings, translations and interactive exercises.
-
+5. **Daily German Tutor** – Vocabulary and interactive exercises.  
    [Visit Website](https://dailygermantutor.com/)
 
-6. **PONS** – German-English dictionary for translations and vocabulary learning.
-
+6. **PONS** – German-English dictionary.  
    [Visit Website](https://en.pons.com/translate/german-english)
 
-7. **dict.cc** – German-English dictionary with translations and vocabulary references.
-
+7. **dict.cc** – Translations and vocabulary.  
    [Visit Website](https://www.dict.cc/)
 
-8. **Anki** – Vocabulary flashcards and spaced repetition.
-
+8. **Anki** – Vocabulary flashcards.  
    [Visit Website](https://apps.ankiweb.net/)
 
-9. **Easy German** – Learn everyday German through real-life conversations and videos.
-
+9. **Easy German** – Everyday conversations.  
    [Visit Website](https://www.easygerman.org/)
 
-10. **Slow German** – German podcasts designed to improve listening comprehension.
-
+10. **Slow German** – Listening practice.  
     [Visit Website](https://slowgerman.com/)
 
-11. **Forvo** – Listen to German word pronunciations by native speakers.
-
+11. **Forvo** – German pronunciation.  
     [Visit Website](https://forvo.com/languages/de/)
 
-12. **Nachrichtenleicht** – Read current news in simplified German.
-
+12. **Nachrichtenleicht** – News in simple German.  
     [Visit Website](https://www.nachrichtenleicht.de/)
 
-13. **Deutsche Welle** – German news, articles and reading materials.
-
+13. **Deutsche Welle** – German news and articles.  
     [Visit Website](https://www.dw.com/)
 
 ---
 
 ## 🇸🇦 For Arabic Speakers
 
-تعلم اللغة الألمانية مجاناً من خلال مجموعة مختارة من المصادر التعليمية باللغة العربية. اكتشف الدروس المجانية، وشرح القواعد، والمفردات، وتمارين الاستماع والمحادثة لمختلف المستويات.
+مصادر مجانية لتعلم اللغة الألمانية باللغة العربية.
 
-### قنوات يوتيوب لتعلم اللغة الألمانية
+### 📺 قنوات يوتيوب
 
-1. **Mohammad Shehata** – دروس لتعلم اللغة الألمانية، وشرح القواعد والمفردات باللغة العربية.
-
-   [زيارة قناة يوتيوب](https://www.youtube.com/@MohammadShehata-Official)
+1. **Mohammad Shehata** – دروس وقواعد اللغة الألمانية.  
+   [زيارة القناة](https://www.youtube.com/@MohammadShehata-Official)
 
 ---
 
 ## 🇪🇸 For Spanish Speakers
 
-Aprende alemán gratis con una selección de recursos educativos en español. Encuentra cursos online, explicaciones gramaticales, vocabulario, pronunciación, ejercicios y materiales de comprensión auditiva para diferentes niveles.
+Recursos gratuitos para aprender alemán en español.
 
-### Canales de YouTube para aprender alemán
+### 📺 Canales de YouTube
 
-1. **Ra Di Alemán** – Aprende alemán con vídeos, explicaciones gramaticales y lecciones en español.
-
-   [Visitar canal de YouTube](https://www.youtube.com/@RaDialem%C3%A1n)
+1. **Ra Di Alemán** – Clases y gramática alemana.  
+   [Visitar canal](https://www.youtube.com/@RaDialem%C3%A1n)
 
 ---
 
@@ -99,15 +84,11 @@ Aprende alemán gratis con una selección de recursos educativos en español. En
 
 Contributions are welcome!
 
-Help us discover and share useful free German learning resources for learners worldwide.
+- Free learning websites
+- YouTube channels
+- Online courses
+- Grammar and vocabulary tools
+- Listening and speaking resources
+- Resources in other languages
 
-You can contribute by suggesting:
-
-- Free German learning websites.
-- YouTube channels.
-- Online courses.
-- Grammar and vocabulary resources.
-- Listening and speaking practice.
-- Learning resources in additional languages.
-
-Let's make German learning accessible to everyone!
+**Let's make German learning accessible to everyone!** 🌍
