@@ -5,10 +5,10 @@ Free German learning resources for learners worldwide.
 ## Explore by Language
 
 - [English](#for-english-speakers)
-- [Español](#for-spanish-speakers)
-- [العربية](#for-arabic-speakers)
-- [Tiếng Việt](#for-vietnamese-speakers)
-- [中文](#for-chinese-speakers)
+- [Español](#para-hispanohablantes)
+- [العربية](#للناطقين-باللغة-العربية)
+- [Tiếng Việt](#dành-cho-người-học-tiếng-đức)
+- [中文](#中文学习者)
 
 ---
 
@@ -32,7 +32,7 @@ Free resources to learn German, including courses, grammar, vocabulary, listenin
 
 ---
 
-## For Spanish Speakers
+## Para Hispanohablantes
 
 Recursos gratuitos para aprender alemán en español.
 
@@ -40,7 +40,7 @@ Recursos gratuitos para aprender alemán en español.
 
 ---
 
-## For Arabic Speakers
+## للناطقين باللغة العربية
 
 مصادر مجانية لتعلم اللغة الألمانية باللغة العربية.
 
@@ -48,7 +48,7 @@ Recursos gratuitos para aprender alemán en español.
 
 ---
 
-## For Vietnamese Speakers
+## Dành Cho Người Học Tiếng Đức
 
 Tài liệu và nguồn học tiếng Đức miễn phí bằng tiếng Việt.
 
@@ -56,7 +56,7 @@ Tài liệu và nguồn học tiếng Đức miễn phí bằng tiếng Việt.
 
 ---
 
-## For Chinese Speakers
+## 中文学习者
 
 提供免费的德语学习资源，帮助中文学习者学习德语。
 
@@ -78,4 +78,4 @@ You can contribute by suggesting:
 - Listening and speaking resources
 - Resources in other languages
 
-**Let's make German learning accessible to everyone!**
+Let's make German learning accessible to everyone!
