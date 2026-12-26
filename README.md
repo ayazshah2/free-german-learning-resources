@@ -17,44 +17,19 @@ Free courses, grammar, vocabulary, listening and practice.
 
 ### 📚 Learning Resources
 
-1. **DW Learn German** – Courses and exercises.  
-   [Visit Website](https://learngerman.dw.com/)
-
-2. **VHS Lernportal** – Structured German courses.  
-   [Visit Website](https://www.vhs-lernportal.de/)
-
-3. **Goethe-Institut** – Grammar and practice.  
-   [Visit Website](https://www.goethe.de/en/spr/ueb.html)
-
-4. **Lingolia** – Grammar and exercises.  
-   [Visit Website](https://deutsch.lingolia.com/en/)
-
-5. **Daily German Tutor** – Vocabulary and interactive exercises.  
-   [Visit Website](https://dailygermantutor.com/)
-
-6. **PONS** – German-English dictionary.  
-   [Visit Website](https://en.pons.com/translate/german-english)
-
-7. **dict.cc** – Translations and vocabulary.  
-   [Visit Website](https://www.dict.cc/)
-
-8. **Anki** – Vocabulary flashcards.  
-   [Visit Website](https://apps.ankiweb.net/)
-
-9. **Easy German** – Everyday conversations.  
-   [Visit Website](https://www.easygerman.org/)
-
-10. **Slow German** – Listening practice.  
-    [Visit Website](https://slowgerman.com/)
-
-11. **Forvo** – German pronunciation.  
-    [Visit Website](https://forvo.com/languages/de/)
-
-12. **Nachrichtenleicht** – News in simple German.  
-    [Visit Website](https://www.nachrichtenleicht.de/)
-
-13. **Deutsche Welle** – German news and articles.  
-    [Visit Website](https://www.dw.com/)
+- [DW Learn German](https://learngerman.dw.com/) – Courses and exercises.
+- [VHS Lernportal](https://www.vhs-lernportal.de/) – German courses.
+- [Goethe-Institut](https://www.goethe.de/en/spr/ueb.html) – Grammar and practice.
+- [Lingolia](https://deutsch.lingolia.com/en/) – Grammar and exercises.
+- [Daily German Tutor](https://dailygermantutor.com/) – Vocabulary and interactive exercises.
+- [PONS](https://en.pons.com/translate/german-english) – German-English dictionary.
+- [dict.cc](https://www.dict.cc/) – Translations and vocabulary.
+- [Anki](https://apps.ankiweb.net/) – Vocabulary flashcards.
+- [Easy German](https://www.easygerman.org/) – Everyday conversations.
+- [Slow German](https://slowgerman.com/) – Listening practice.
+- [Forvo](https://forvo.com/languages/de/) – German pronunciation.
+- [Nachrichtenleicht](https://www.nachrichtenleicht.de/) – News in simple German.
+- [Deutsche Welle](https://www.dw.com/) – German news and articles.
 
 ---
 
@@ -64,8 +39,7 @@ Free courses, grammar, vocabulary, listening and practice.
 
 ### 📺 قنوات يوتيوب
 
-1. **Mohammad Shehata** – دروس وقواعد اللغة الألمانية.  
-   [زيارة القناة](https://www.youtube.com/@MohammadShehata-Official)
+- [Mohammad Shehata](https://www.youtube.com/@MohammadShehata-Official) – دروس وقواعد اللغة الألمانية.
 
 ---
 
@@ -75,8 +49,7 @@ Recursos gratuitos para aprender alemán en español.
 
 ### 📺 Canales de YouTube
 
-1. **Ra Di Alemán** – Clases y gramática alemana.  
-   [Visitar canal](https://www.youtube.com/@RaDialem%C3%A1n)
+- [Ra Di Alemán](https://www.youtube.com/@RaDialem%C3%A1n) – Clases y gramática alemana.
 
 ---
 
