@@ -3,18 +3,11 @@
 
 A curated collection of free German learning resources for learners worldwide. Discover free courses, grammar guides, vocabulary tools, listening practice, exercises and YouTube channels in different languages.
 
-## 📚 Explore Resources by Language
+## 🌍 Explore by Language
 
-Choose your preferred language to discover German learning resources.
-
-- 🇬🇧 **[English – Learn German](#for-english-speakers)**  
-  Free German learning resources for English-speaking learners.
-
-- 🇸🇦 **[العربية – تعلم اللغة الألمانية](#for-arabic-speakers)**  
-  مصادر مجانية لتعلم اللغة الألمانية باللغة العربية.
-
-- 🇪🇸 **[Español – Aprende alemán](#for-spanish-speakers)**  
-  Recursos gratuitos para aprender alemán en español.
+- 🇬🇧 [English](#for-english-speakers)
+- 🇸🇦 [العربية](#for-arabic-speakers)
+- 🇪🇸 [Español](#for-spanish-speakers)
 
 ---
 
