@@ -6,10 +6,10 @@ Free German learning resources for learners worldwide.
 
 - [English](#for-english-speakers)
 - [Español](#para-hispanohablantes)
-- [العربية](#للناطقين-باللغة-العربية)
 - [Tiếng Việt](#dành-cho-người-học-tiếng-đức)
 - [中文](#中文学习者)
 - [Türkçe](#almanca-öğrenenler-için)
+- [العربية](#للناطقين-باللغة-العربية)
 - [فارسی](#برای-فارسی‌زبانان)
 
 ---
@@ -42,14 +42,6 @@ Recursos gratuitos para aprender alemán en español.
 
 ---
 
-## للناطقين باللغة العربية
-
-مصادر مجانية لتعلم اللغة الألمانية باللغة العربية.
-
-- [Mohammad Shehata](https://www.youtube.com/@MohammadShehata-Official) – دروس وقواعد اللغة الألمانية.
-
----
-
 ## Dành Cho Người Học Tiếng Đức
 
 Tài liệu và nguồn học tiếng Đức miễn phí bằng tiếng Việt.
@@ -72,6 +64,14 @@ Tài liệu và nguồn học tiếng Đức miễn phí bằng tiếng Việt.
 Türkçe konuşanlar için ücretsiz Almanca öğrenme kaynakları.
 
 - [YouTube Kanalı](https://www.youtube.com/channel/UCqfbVU8aEdM6Nkn9GxrcZDg) – Almanca öğrenme dersleri ve videoları.
+
+---
+
+## للناطقين باللغة العربية
+
+مصادر مجانية لتعلم اللغة الألمانية باللغة العربية.
+
+- [Mohammad Shehata](https://www.youtube.com/@MohammadShehata-Official) – دروس وقواعد اللغة الألمانية.
 
 ---
 
