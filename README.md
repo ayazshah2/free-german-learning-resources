@@ -16,8 +16,6 @@ Free German learning resources for learners worldwide.
 
 Free resources to learn German, including courses, grammar, vocabulary, listening and practice.
 
-### Websites
-
 - [DW Learn German](https://learngerman.dw.com/) – Courses and exercises.
 - [VHS Lernportal](https://www.vhs-lernportal.de/) – German courses.
 - [Goethe-Institut](https://www.goethe.de/en/spr/ueb.html) – Grammar and practice.
@@ -38,8 +36,6 @@ Free resources to learn German, including courses, grammar, vocabulary, listenin
 
 Recursos gratuitos para aprender alemán en español.
 
-### YouTube Channels
-
 - [Ra Di Alemán](https://www.youtube.com/@RaDialem%C3%A1n) – Clases y gramática alemana.
 
 ---
@@ -47,8 +43,6 @@ Recursos gratuitos para aprender alemán en español.
 ## For Arabic Speakers
 
 مصادر مجانية لتعلم اللغة الألمانية باللغة العربية.
-
-### YouTube Channels
 
 - [Mohammad Shehata](https://www.youtube.com/@MohammadShehata-Official) – دروس وقواعد اللغة الألمانية.
 
@@ -58,8 +52,6 @@ Recursos gratuitos para aprender alemán en español.
 
 Tài liệu và nguồn học tiếng Đức miễn phí bằng tiếng Việt.
 
-### YouTube Channels
-
 - [Tam Nguyen PRIMA](https://www.youtube.com/@TamNguyenPRIMA) – Học tiếng Đức qua các bài giảng và video.
 
 ---
@@ -68,12 +60,7 @@ Tài liệu và nguồn học tiếng Đức miễn phí bằng tiếng Việt.
 
 提供免费的德语学习资源，帮助中文学习者学习德语。
 
-### Websites
-
 - [Leon Deutsch](https://leondeutsch.cn/) – 面向中文学习者的德语学习资源。
-
-### YouTube Channels
-
 - [RRRanTV](https://www.youtube.com/@RRRanTV) – 德语学习视频和教学内容。
 
 ---
