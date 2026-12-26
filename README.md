@@ -1,3 +1,4 @@
+
 # Free German Learning Resources
 
 Free German learning resources for learners worldwide.
@@ -6,6 +7,7 @@ Free German learning resources for learners worldwide.
 
 - [English](#for-english-speakers)
 - [Español](#para-hispanohablantes)
+- [Français](#pour-les-francophones)
 - [Tiếng Việt](#dành-cho-người-học-tiếng-đức)
 - [中文](#中文学习者)
 - [Türkçe](#almanca-öğrenenler-için)
@@ -39,6 +41,14 @@ Free resources to learn German, including courses, grammar, vocabulary, listenin
 Recursos gratuitos para aprender alemán en español.
 
 - [Ra Di Alemán](https://www.youtube.com/@RaDialem%C3%A1n) – Clases y gramática alemana.
+
+---
+
+## Pour les francophones
+
+Ressources gratuites pour apprendre l'allemand en français.
+
+- [Chaîne YouTube](https://www.youtube.com/channel/UCEnnkHi7oFpTmaL8PUmryzw) – Cours et vidéos pour apprendre l'allemand.
 
 ---
 
